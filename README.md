@@ -37,7 +37,3 @@ Each `run_phaseN.py` is run from the project folder and writes tables (`.md`) an
 ## Roadmap
 
 See `PROJECT_PLAN.md` for details and the optional extension modules (HMM / Bayesian network, two-car duel with expectiminimax, CSP race strategy, CNF safety rules).
-
-## Notes
-
-Developed with assistance from Claude (Anthropic) for code generation and experiment design.
